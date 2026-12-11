@@ -1,0 +1,100 @@
+{
+ "run": "ttrl_r1",
+ "train_job": 241780,
+ "test_job": 241781,
+ "tested": "2026-11-10 19:49",
+ "samples_per_problem": 8,
+ "vs_base8": {
+  "all": {
+   "n": 93,
+   "base": 0.75806,
+   "student": 0.77419,
+   "diff": 0.016129,
+   "lo": -0.010753,
+   "hi": 0.043011
+  },
+  "A": {
+   "n": 47,
+   "base": 0.78457,
+   "student": 0.77128,
+   "diff": -0.013298,
+   "lo": -0.045213,
+   "hi": 0.015957
+  },
+  "B": {
+   "n": 46,
+   "base": 0.73098,
+   "student": 0.77717,
+   "diff": 0.046196,
+   "lo": 0.0081522,
+   "hi": 0.092391
+  }
+ },
+ "tokens": {
+  "n": 93,
+  "base": 37316.0,
+  "student": 35059.0,
+  "diff": -2256.9,
+  "lo": -3063.5,
+  "hi": -1451.0
+ },
+ "base": {
+  "all": 0.75806,
+  "A": 0.78457,
+  "B": 0.73098,
+  "tokens": 37316.0,
+  "n": {
+   "all": 93,
+   "A": 47,
+   "B": 46
+  }
+ },
+ "vote_label_teacher": {
+  "all": 0.87097,
+  "A": 0.87234,
+  "B": 0.86957
+ },
+ "vs_base32": {
+  "note": "student (8 samples) minus the 32 cached samples of the unchanged model (runs/baseline_q35_*.jsonl), bootstrap over problems",
+  "base32": {
+   "all": 0.758,
+   "A": 0.765,
+   "B": 0.751
+  },
+  "all": {
+   "diff": 0.016,
+   "lo": -0.006,
+   "hi": 0.042
+  },
+  "A": {
+   "diff": 0.007,
+   "lo": -0.027,
+   "hi": 0.044
+  },
+  "B": {
+   "diff": 0.026,
+   "lo": -0.004,
+   "hi": 0.06
+  }
+ },
+ "label_agreement": {
+  "note": "share of samples giving the vote's answer, student minus pooled base (8+32 samples)",
+  "A_trained_44": {
+   "base32": 0.827,
+   "base8": 0.872,
+   "student": 0.858,
+   "diff": 0.022,
+   "lo": -0.012,
+   "hi": 0.058
+  },
+  "B_unseen_42": {
+   "base32": 0.841,
+   "base8": 0.821,
+   "student": 0.869,
+   "diff": 0.032,
+   "lo": -0.002,
+   "hi": 0.07
+  }
+ },
+ "gate": "half A did not move toward its teacher (87.2%): no round 2 at this dose"
+}

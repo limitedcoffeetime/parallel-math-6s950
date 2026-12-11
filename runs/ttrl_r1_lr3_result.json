@@ -1,0 +1,298 @@
+{
+ "run": "ttrl_r1_lr3",
+ "train_job": 241792,
+ "test_job": 241793,
+ "tested": "2026-11-10 20:12",
+ "samples_per_problem": 8,
+ "note": "test preempted once; the rerun reused the answers the first attempt had cached (runs/raw), same merged bf16 model",
+ "vs_base8": {
+  "all": {
+   "n": 93,
+   "base": 0.75806,
+   "student": 0.80511,
+   "diff": 0.047043,
+   "lo": 0.024194,
+   "hi": 0.072581
+  },
+  "A": {
+   "n": 47,
+   "base": 0.78457,
+   "student": 0.80851,
+   "diff": 0.023936,
+   "lo": 0.0,
+   "hi": 0.047872
+  },
+  "B": {
+   "n": 46,
+   "base": 0.73098,
+   "student": 0.80163,
+   "diff": 0.070652,
+   "lo": 0.032609,
+   "hi": 0.11413
+  }
+ },
+ "tokens": {
+  "n": 93,
+  "base": 37316.0,
+  "student": 34163.0,
+  "diff": -3152.5,
+  "lo": -3966.4,
+  "hi": -2337.8
+ },
+ "base": {
+  "all": 0.75806,
+  "A": 0.78457,
+  "B": 0.73098,
+  "tokens": 37316.0,
+  "n": {
+   "all": 93,
+   "A": 47,
+   "B": 46
+  }
+ },
+ "vote_label_teacher": {
+  "all": 0.87097,
+  "A": 0.87234,
+  "B": 0.86957
+ },
+ "vs_base32": {
+  "all": {
+   "diff": 0.047,
+   "lo": 0.027,
+   "hi": 0.07
+  },
+  "A": {
+   "diff": 0.044,
+   "lo": 0.012,
+   "hi": 0.078
+  },
+  "B": {
+   "diff": 0.051,
+   "lo": 0.025,
+   "hi": 0.082
+  }
+ },
+ "vs_ttrl_r1": {
+  "all": {
+   "diff": 0.031,
+   "lo": 0.008,
+   "hi": 0.055
+  }
+ },
+ "cut_off_share": {
+  "base8": 0.164,
+  "base32": 0.188,
+  "split_a": 0.16,
+  "ttrl_r1": 0.156,
+  "ttrl_r1_lr3": 0.134
+ },
+ "right_when_finished": {
+  "base8": 0.907,
+  "base32": 0.931,
+  "split_a": 0.914,
+  "ttrl_r1": 0.917,
+  "ttrl_r1_lr3": 0.929
+ },
+ "per_bench": {
+  "aime_2026": {
+   "base8": 0.85,
+   "base32": 0.86,
+   "ttrl_r1": 0.85,
+   "ttrl_r1_lr3": 0.888
+  },
+  "hmmt_feb_2026": {
+   "base8": 0.667,
+   "base32": 0.655,
+   "ttrl_r1": 0.678,
+   "ttrl_r1_lr3": 0.712
+  },
+  "hmmt_nov_2025": {
+   "base8": 0.767,
+   "base32": 0.768,
+   "ttrl_r1": 0.804,
+   "ttrl_r1_lr3": 0.825
+  }
+ },
+ "label_agreement": {
+  "A_trained_44": {
+   "pooled_base": 0.836,
+   "student": 0.886,
+   "diff": 0.051,
+   "lo": 0.02,
+   "hi": 0.085
+  },
+  "B_unseen_42": {
+   "pooled_base": 0.837,
+   "student": 0.896,
+   "diff": 0.059,
+   "lo": 0.026,
+   "hi": 0.096
+  }
+ },
+ "gate": "half A moved (+4.4 vs the 32-sample base); confirmation with 24 more samples per problem is job 241881",
+ "n8_files": "runs/n8/budget_ttrl_r1_lr3_*.jsonl",
+ "confirm_32": {
+  "job": 241881,
+  "finished": "2026-11-11 00:47",
+  "samples_per_problem": 32,
+  "note": "the first 8 samples are those of job 241793 (identical, in order); 24 per problem are new",
+  "all32_vs_base8": {
+   "all": {
+    "n": 93,
+    "base": 0.7581,
+    "student": 0.797,
+    "diff": 0.039,
+    "lo": 0.0178,
+    "hi": 0.0618
+   },
+   "A": {
+    "n": 47,
+    "base": 0.7846,
+    "student": 0.8005,
+    "diff": 0.016,
+    "lo": -0.0066,
+    "hi": 0.0399
+   },
+   "B": {
+    "n": 46,
+    "base": 0.731,
+    "student": 0.7935,
+    "diff": 0.0625,
+    "lo": 0.0279,
+    "hi": 0.1005
+   }
+  },
+  "all32_vs_base32": {
+   "all": {
+    "n": 93,
+    "base": 0.7577,
+    "student": 0.797,
+    "diff": 0.0393,
+    "lo": 0.0205,
+    "hi": 0.0595
+   },
+   "A": {
+    "n": 47,
+    "base": 0.7646,
+    "student": 0.8005,
+    "diff": 0.0359,
+    "lo": 0.0093,
+    "hi": 0.0658
+   },
+   "B": {
+    "n": 46,
+    "base": 0.7507,
+    "student": 0.7935,
+    "diff": 0.0428,
+    "lo": 0.0183,
+    "hi": 0.0727
+   }
+  },
+  "fresh24_vs_base8": {
+   "all": {
+    "n": 93,
+    "base": 0.7581,
+    "student": 0.7944,
+    "diff": 0.0363,
+    "lo": 0.0148,
+    "hi": 0.0596
+   },
+   "A": {
+    "n": 47,
+    "base": 0.7846,
+    "student": 0.7979,
+    "diff": 0.0133,
+    "lo": -0.0098,
+    "hi": 0.0381
+   },
+   "B": {
+    "n": 46,
+    "base": 0.731,
+    "student": 0.7908,
+    "diff": 0.0598,
+    "lo": 0.0245,
+    "hi": 0.0987
+   }
+  },
+  "fresh24_vs_base32": {
+   "all": {
+    "n": 93,
+    "base": 0.7577,
+    "student": 0.7944,
+    "diff": 0.0366,
+    "lo": 0.0169,
+    "hi": 0.0576
+   },
+   "A": {
+    "n": 47,
+    "base": 0.7646,
+    "student": 0.7979,
+    "diff": 0.0332,
+    "lo": 0.0075,
+    "hi": 0.0634
+   },
+   "B": {
+    "n": 46,
+    "base": 0.7507,
+    "student": 0.7908,
+    "diff": 0.0401,
+    "lo": 0.0134,
+    "hi": 0.072
+   }
+  },
+  "tokens_vs_base32": {
+   "n": 93,
+   "base": 37901.5985,
+   "student": 34351.1448,
+   "diff": -3550.4536,
+   "lo": -4094.9553,
+   "hi": -2988.9765
+  },
+  "cut_off_vs_base32": {
+   "n": 93,
+   "base": 0.1875,
+   "student": 0.1381,
+   "diff": -0.0494,
+   "lo": -0.0729,
+   "hi": -0.0279
+  },
+  "right_when_finished": {
+   "base8": 0.907,
+   "base32": 0.931,
+   "student32": 0.924
+  },
+  "vote_of_k_ties_split": {
+   "base32": {
+    "8": 0.853,
+    "16": 0.87,
+    "32": 0.882
+   },
+   "student": {
+    "8": 0.879,
+    "16": 0.885,
+    "32": 0.882
+   },
+   "note": "scratchpad confirm/confirm.py; votes of 32 agree in right/wrong on all 93 problems"
+  },
+  "any_sample_right_of_32": {
+   "base32": 0.914,
+   "student": 0.925
+  },
+  "vote_label_rule": {
+   "base": {
+    "all": 0.871,
+    "A": 0.8723,
+    "B": 0.8696
+   },
+   "student": {
+    "all": 0.8817,
+    "A": 0.8723,
+    "B": 0.8913
+   }
+  },
+  "labels_changed": [
+   "aime_2026/15",
+   "hmmt_nov_2025/16"
+  ]
+ }
+}
